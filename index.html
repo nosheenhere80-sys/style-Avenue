@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Avenue | Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Style Avenue.</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="cart">
+        🛍️ Cart: <span id="cart-count">0</span>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p>NEW COLLECTION 2026</p>
+        <h1>Discover Your<br>Unique Style</h1>
+        <p>Fashion that makes you feel confident and beautiful.</p>
+        <a href="#products" class="btn">Explore Collection</a>
+    </div>
+</section>
+
+<section id="categories">
+    <h2>Explore Categories</h2>
+
+    <div class="categories">
+        <div class="category">👗<h3>Women</h3></div>
+        <div class="category">👔<h3>Men</h3></div>
+        <div class="category">👟<h3>Shoes</h3></div>
+        <div class="category">👜<h3>Accessories</h3></div>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Our Collection</h2>
+
+    <input type="text" id="search"
+    placeholder="Search products...">
+
+    <div class="filters">
+        <button onclick="filterProducts('All')">All</button>
+        <button onclick="filterProducts('Women')">Women</button>
+        <button onclick="filterProducts('Men')">Men</button>
+        <button onclick="filterProducts('Shoes')">Shoes</button>
+        <button onclick="filterProducts('Accessories')">Accessories</button>
+    </div>
+
+    <div class="product-container" id="product-list"></div>
+</section>
+
+<section id="about">
+    <h2>About Style Avenue</h2>
+    <p>
+        Style Avenue is an online fashion destination
+        offering stylish clothing, shoes and accessories.
+        Our goal is to make fashion simple, beautiful
+        and accessible for everyone.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: styleavenue@example.com</p>
+    <p>Phone: +92 300 1234567</p>
+</section>
+
+<footer>
+    <p>© 2026 Style Avenue. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
